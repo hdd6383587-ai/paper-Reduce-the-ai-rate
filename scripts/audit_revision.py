@@ -9,7 +9,7 @@ import re
 from pathlib import Path
 
 TOKEN_PATTERNS = {
-    "numbers": r"(?<![\w.])[-+]?\d+(?:\.\d+)?%?",
+    "numbers": r"(?<![A-Za-z0-9_.])[-+]?\d+(?:\.\d+)?%?",
     "citations": r"\[[0-9,\-–—\s]+\]|\（[^（）]{0,40}?(?:19|20)\d{2}[^（）]{0,20}?\）",
     "latin_terms": r"\b[A-Za-z][A-Za-z0-9_.+\-/]*\b",
 }
