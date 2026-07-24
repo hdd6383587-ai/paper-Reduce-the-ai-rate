@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文学术表达优化"
+  short_description: "在保留事实、引文与论证逻辑的前提下优化中文论文表达"
+  default_prompt: "使用 $polish-chinese-academic-writing 对这段中文论文做最小必要润色，并给出修改说明。"
